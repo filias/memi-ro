@@ -34,6 +34,13 @@ config = MemiConfig(
     wikipedia_lang="en",
     title="memi romania",
     subtitle="practise your memory of Romania",
+    # Search and link previews (see memi_engine/seo.py): what Google shows
+    # for the home page and for each category's landing page.
+    description="Free picture quiz about Romania: name its counties, cities, sights, food, kings and famous people, and learn Romanian words.",
+    home_title="memi romania — picture quiz about Romania",
+    category_title="{category} picture quiz — {title}",
+    category_description="{category}: {count} cards to name from memory. {description}",
+    category_intro="{count} cards in this category. Look at each picture and try to name it before you reveal the answer.",
     favicon_color="#002B7F",
     # GoatCounter (privacy-friendly, no cookies), memi-ro's own site.
     analytics_html=(
