@@ -5,12 +5,13 @@ from memi_engine import MemiConfig, create_app
 # Import providers to register them
 import memi_ro.providers  # noqa: F401
 
-# The home page's empty card shows Romania's outline in its flag above
+# The home page's empty card shows Romania's outline in one colour above
 # "pick a category". The engine has no setting for that, so this rides on
 # analytics_html (raw HTML at the bottom of every page, after app.js): while
-# the card still says "pick a category", put the flag map above the text.
+# the card still says "pick a category", put the map above the text.
 # Loading a category replaces the card's text, so the map goes with it.
-# Flag map: Wikimedia Commons, "Flag map of Romania.svg", public domain.
+# static/map-romania.png: the outline of Wikimedia Commons' "Flag map of
+# Romania.svg" (public domain), in one colour.
 HOME_CARD_HTML = """
 <style>
     #status.home { width: 100%; text-align: center; }
@@ -21,7 +22,7 @@ HOME_CARD_HTML = """
     var status = document.getElementById('status');
     if (status && status.textContent.trim() === 'pick a category') {
         status.classList.add('home');
-        status.insertAdjacentHTML('afterbegin', '<img class="home-map" src="/static/flag-map-romania.svg" alt="Romania">');
+        status.insertAdjacentHTML('afterbegin', '<img class="home-map" src="/static/map-romania.png" alt="Romania">');
     }
 })();
 </script>
@@ -112,8 +113,8 @@ config = MemiConfig(
         Maps &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>
         contributors.</p>
     """,
-    # The "all done" card shows the same flag map as the home card.
-    done_html='<img class="home-map" src="/static/flag-map-romania.svg" alt="Romania">',
+    # The "all done" card shows the same map as the home card.
+    done_html='<img class="home-map" src="/static/map-romania.png" alt="Romania">',
 )
 
 import os
