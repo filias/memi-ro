@@ -123,6 +123,7 @@ class FoodProvider(CategoryProvider):
 
 class PeopleProvider(CategoryProvider):
     override_name = True
+    question = "who is it?"
 
     def get_image(self, item):
         filename = PEOPLE_FILES.get(item)
