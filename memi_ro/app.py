@@ -4,6 +4,7 @@ from memi_engine import MemiConfig, create_app
 
 # Import providers to register them
 import memi_ro.providers  # noqa: F401
+from memi_ro.descriptions import DESCRIPTIONS
 
 # The home page's empty card shows Romania's outline in one colour above
 # "pick a category". The engine has no setting for that, so this rides on
@@ -42,6 +43,7 @@ config = MemiConfig(
     category_title="{category} picture quiz — {title}",
     category_description="{category}: {count} cards to name from memory. {description}",
     category_intro="{count} cards in this category. Look at each picture and try to name it before you reveal the answer.",
+    category_descriptions=DESCRIPTIONS,
     favicon_color="#002B7F",
     # GoatCounter (privacy-friendly, no cookies), memi-ro's own site.
     analytics_html=(
