@@ -102,6 +102,10 @@ COMMONS_FILES = {
     "Constantin Brâncoveanu": "Constantin Brâncoveanu (1709).jpg",
     "Ștefan Luchian": "Stefan Luchian - Autoportret.jpg",
     "Gheorghe Hagi": "Gheorghe Hagi.JPG",
+    # As they're best known, not as they look today.
+    "Nadia Comăneci": "Nadia Comăneci 1976b.jpg",
+    "Ilie Năstase": "Elie Nastase en 1973.jpg",
+    "Ion Țiriac": "Davis Cup 1972 România-SUA 06.jpg",
 }
 
 # Who they were (the card's tag)
